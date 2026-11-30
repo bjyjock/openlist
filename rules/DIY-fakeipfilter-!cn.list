@@ -5,6 +5,10 @@
 # 最后更新: 2026-04-02
 # ============================================================
 
+# ----- google 商店 -----
++.services.googleapis.cn
++.googleapis.cn
++.xn--ngstr-lra8j.com
 # ----- Gemini -----
 +.gemini.google.com
 +.gemini.google
