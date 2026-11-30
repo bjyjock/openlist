@@ -7,9 +7,6 @@
 # ============================================================
 
 # ----- -----
-+.services.googleapis.cn
-+.googleapis.cn
-+.xn--ngstr-lra8j.com
 +.dockerhub.com
 +.ftp.afrinic.net
 +.ftp.apnic.net
