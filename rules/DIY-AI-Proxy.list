@@ -1,32 +1,12 @@
 # ============================================================
-# DIY-Domain-Proxy —— 自用域名代理
+# DIY-AI-Proxy —— 自用 AI 服务域名代理
 # behavior: domain  |  format: text
-# 用途: 个人额外补充规则（小站/非大众站）
-# 说明: 同组(代理)重复已剔除; 与直连类重合的作为覆盖保留
-# 最后更新: 2026-04-02
+# 用途: 个人额外补充 AI 平台及相关服务域名
+# 说明: 按 AI 平台分组; 同组重复域名自行去重
+# 最后更新: 2026-12-03
 # ============================================================
 
-# ----- -----
-+.dockerhub.com
-+.ftp.afrinic.net
-+.ftp.apnic.net
-+.ftp.arin.net
-+.ftp.lacnic.net
-+.ftp.ripe.net
-+.c.mi.com
-+.v2rayssr.com
-+.yecaoyun.com
-+.hassbian.com
-+.hdhive.com
-+.www.scamalytics.com
-+.www.gq685.com
-+.nullbr.online
-+.forums.unraid.net
-+.moujiaozi.tech
-+.ipleak.net
-+.dorcelvision.com
-+.dian115.com
-+.re0.me
-+.chat.z.ai
+# ----- AI酒馆 -----
++.aceai.space
 
-# ----- 覆盖保留（与代理类规则重合，但需要直连/代理优先）-----
+# ----- 其他 AI 服务 -----
