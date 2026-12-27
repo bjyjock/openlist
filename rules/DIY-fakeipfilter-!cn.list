@@ -8,7 +8,6 @@
 # ----- google 商店 -----
 +.services.googleapis.cn
 +.googleapis.cn
-+.xn--ngstr-lra8j.com
 # ----- Gemini -----
 # +.gemini.google.com
 # +.gemini.google
